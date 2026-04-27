@@ -1,5 +1,9 @@
 # Symptom Extractor — Agent Skill
 
+## Demo
+
+[Watch the demo on YouTube](https://youtu.be/b_-cAF11wd4)
+
 ## What the Skill Does
 
 The **symptom-extractor** skill accepts a client's free-text health description and returns a structured JSON file (`symptoms.json`) where every distinct symptom is its own record. Each record captures the symptom name, the client's own words, and — when inferable from the text — duration, severity (`mild` / `moderate` / `severe`), affected body area, and contextual notes.
