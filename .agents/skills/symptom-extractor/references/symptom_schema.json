@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SymptomReport",
+  "type": "object",
+  "required": ["generated_at", "symptoms"],
+  "properties": {
+    "generated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 UTC timestamp of when the file was generated"
+    },
+    "symptoms": {
+      "type": "array",
+      "description": "List of extracted symptoms",
+      "items": {
+        "type": "object",
+        "required": ["id", "symptom", "description"],
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Sequential identifier starting at 1"
+          },
+          "symptom": {
+            "type": "string",
+            "description": "Canonical short name of the symptom (e.g. 'headache', 'nausea')"
+          },
+          "description": {
+            "type": "string",
+            "description": "Client's own words describing the symptom"
+          },
+          "duration": {
+            "type": "string",
+            "description": "How long the symptom has been present (e.g. '2 days', 'since this morning')"
+          },
+          "severity": {
+            "type": "string",
+            "enum": ["mild", "moderate", "severe"],
+            "description": "Inferred or stated severity level"
+          },
+          "body_area": {
+            "type": "string",
+            "description": "Affected body region (e.g. 'head', 'chest', 'abdomen')"
+          },
+          "notes": {
+            "type": "string",
+            "description": "Additional context such as onset triggers, associated symptoms, or ambiguities"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

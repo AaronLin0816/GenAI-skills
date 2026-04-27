@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-04-27T02:06:14.931858+00:00",
+  "symptoms": [
+    {
+      "id": 1,
+      "symptom": "chest pain",
+      "description": "chest pain",
+      "severity": "severe",
+      "body_area": "chest",
+      "notes": "Client also reports left arm numbness occurring alongside chest pain; seek emergency medical attention immediately"
+    },
+    {
+      "id": 2,
+      "symptom": "numbness",
+      "description": "left arm feels numb",
+      "severity": "severe",
+      "body_area": "left arm",
+      "notes": "Occurring concurrently with chest pain; seek emergency medical attention immediately"
+    }
+  ]
+}
